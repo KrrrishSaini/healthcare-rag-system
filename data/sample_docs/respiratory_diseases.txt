@@ -1,0 +1,147 @@
+Respiratory Diseases: Asthma and COPD
+
+ASTHMA
+
+Definition and Epidemiology
+Asthma is a chronic inflammatory disorder of the airways characterized by variable and recurring symptoms, airflow obstruction, bronchial hyperresponsiveness, and underlying inflammation. It affects approximately 300 million people worldwide and causes approximately 250,000 deaths annually. Asthma can develop at any age but most commonly begins in childhood.
+
+Pathophysiology
+The key pathological features of asthma include:
+1. Airway Inflammation: Infiltration by eosinophils, mast cells, T-lymphocytes, and neutrophils
+2. Airway Hyperresponsiveness: Exaggerated bronchoconstriction in response to various stimuli
+3. Airway Remodeling: Structural changes including subepithelial fibrosis, smooth muscle hypertrophy, angiogenesis, and mucous gland hyperplasia
+4. Mucus Hypersecretion: Goblet cell hyperplasia leading to mucus plugging
+
+The inflammatory cascade involves IgE-mediated mast cell degranulation (early phase) followed by eosinophilic inflammation and cytokine release (late phase). Key mediators include histamine, leukotrienes, prostaglandins, and various interleukins (IL-4, IL-5, IL-13).
+
+Classification of Asthma Severity (Before Treatment)
+- Intermittent: Symptoms less than or equal to 2 days/week; nighttime awakenings less than or equal to 2x/month; FEV1 greater than 80% predicted
+- Mild Persistent: Symptoms greater than 2 days/week but not daily; nighttime awakenings 3-4x/month; FEV1 greater than 80% predicted
+- Moderate Persistent: Daily symptoms; nighttime awakenings greater than 1x/week; FEV1 60-80% predicted
+- Severe Persistent: Symptoms throughout the day; nighttime awakenings often 7x/week; FEV1 less than 60% predicted
+
+Triggers
+- Allergens: Dust mites, pollen, mold, pet dander, cockroach allergens
+- Irritants: Tobacco smoke, air pollution, strong odors, chemical fumes
+- Respiratory infections: Viral upper respiratory infections (most common trigger for exacerbations)
+- Exercise: Exercise-induced bronchoconstriction
+- Weather changes: Cold air, humidity changes
+- Medications: Aspirin, NSAIDs, beta-blockers
+- Emotional stress
+- Gastroesophageal reflux disease (GERD)
+- Occupational exposures
+
+Diagnosis
+1. Spirometry: Demonstrates airflow obstruction (FEV1/FVC ratio less than 0.70) with significant reversibility (greater than or equal to 12% and 200 mL improvement in FEV1 after bronchodilator)
+2. Peak Expiratory Flow (PEF): Variability greater than 20% suggests asthma
+3. Bronchial provocation testing: Methacholine or histamine challenge (positive if PC20 less than 8 mg/mL)
+4. Fractional Exhaled Nitric Oxide (FeNO): Elevated levels (greater than 50 ppb in adults) suggest eosinophilic airway inflammation
+5. Allergy testing: Skin prick tests or specific IgE to identify triggers
+6. Complete blood count: May show eosinophilia
+7. Chest X-ray: Usually normal; helps rule out alternative diagnoses
+
+Pharmacological Management
+
+Controller Medications (Long-term):
+1. Inhaled Corticosteroids (ICS): Cornerstone of asthma management
+   - Low dose: Fluticasone 100-250 mcg/day, Budesonide 200-400 mcg/day
+   - Medium dose: Fluticasone 250-500 mcg/day, Budesonide 400-800 mcg/day
+   - High dose: Fluticasone greater than 500 mcg/day, Budesonide greater than 800 mcg/day
+
+2. Long-Acting Beta2-Agonists (LABA): Salmeterol, formoterol (always with ICS, never as monotherapy)
+
+3. Leukotriene Receptor Antagonists (LTRA): Montelukast, zafirlukast
+
+4. Long-Acting Muscarinic Antagonists (LAMA): Tiotropium (add-on for uncontrolled asthma)
+
+5. Biologic Therapies (for severe asthma):
+   - Omalizumab: Anti-IgE antibody (for allergic asthma)
+   - Mepolizumab, Reslizumab: Anti-IL-5 (for eosinophilic asthma)
+   - Benralizumab: Anti-IL-5 receptor (for eosinophilic asthma)
+   - Dupilumab: Anti-IL-4 receptor alpha (for eosinophilic/type 2 asthma)
+
+Reliever Medications (Quick-relief):
+1. Short-Acting Beta2-Agonists (SABA): Salbutamol/albuterol (preferred rescue therapy)
+2. Short-Acting Muscarinic Antagonists: Ipratropium (used in acute severe asthma)
+3. Systemic Corticosteroids: Prednisolone (for acute exacerbations)
+
+GINA Stepwise Approach:
+Step 1: As-needed low-dose ICS-formoterol
+Step 2: Low-dose ICS daily or as-needed low-dose ICS-formoterol
+Step 3: Low-dose ICS-LABA
+Step 4: Medium-dose ICS-LABA
+Step 5: High-dose ICS-LABA + add-on therapy (LAMA, biologic, or low-dose OCS)
+
+CHRONIC OBSTRUCTIVE PULMONARY DISEASE (COPD)
+
+Definition and Epidemiology
+COPD is a common, preventable, and treatable disease characterized by persistent respiratory symptoms and airflow limitation due to airway and/or alveolar abnormalities usually caused by significant exposure to noxious particles or gases. COPD affects approximately 380 million people worldwide and is the third leading cause of death globally.
+
+Risk Factors
+- Tobacco smoking (most important risk factor; accounts for approximately 80-90% of cases)
+- Occupational dust and chemical exposure
+- Indoor air pollution (biomass fuel use for cooking/heating)
+- Outdoor air pollution
+- Alpha-1 antitrypsin deficiency (genetic risk factor)
+- Childhood respiratory infections
+- Asthma and airway hyperresponsiveness
+- Low socioeconomic status
+
+Pathophysiology
+COPD involves two main processes:
+1. Chronic Bronchitis: Chronic inflammation of the bronchi leading to mucus hypersecretion, airway wall thickening, and luminal narrowing. Defined clinically as productive cough for at least 3 months in 2 consecutive years.
+2. Emphysema: Destruction of alveolar walls distal to terminal bronchioles, leading to enlarged air spaces and loss of elastic recoil. This results in air trapping and hyperinflation.
+
+The inflammatory process involves neutrophils, macrophages, and CD8+ T-lymphocytes. Key mediators include leukotriene B4, IL-8, and TNF-alpha. Protease-antiprotease imbalance and oxidative stress contribute to tissue destruction.
+
+GOLD Classification of Airflow Limitation (Post-bronchodilator FEV1)
+- GOLD 1 (Mild): FEV1 greater than or equal to 80% predicted
+- GOLD 2 (Moderate): 50% less than or equal to FEV1 less than 80% predicted
+- GOLD 3 (Severe): 30% less than or equal to FEV1 less than 50% predicted
+- GOLD 4 (Very Severe): FEV1 less than 30% predicted
+
+GOLD ABCD Assessment Tool combines:
+- Spirometric classification (GOLD 1-4)
+- Symptom burden (mMRC dyspnea scale or CAT score)
+- Exacerbation history
+
+Diagnosis
+1. Spirometry: Post-bronchodilator FEV1/FVC less than 0.70 confirms airflow limitation
+2. Clinical assessment: Chronic cough, sputum production, dyspnea, exposure history
+3. Chest X-ray: Hyperinflation, flattened diaphragm, increased retrosternal airspace
+4. CT scan: Emphysema pattern, bronchial wall thickening
+5. Alpha-1 antitrypsin level: Screen in young patients or those with family history
+6. Pulse oximetry and arterial blood gases: Assess for hypoxemia and hypercapnia
+7. 6-minute walk test: Assess functional capacity
+
+Pharmacological Management
+
+Bronchodilators (Mainstay of treatment):
+1. Short-Acting Beta2-Agonists (SABA): Salbutamol (for acute relief)
+2. Short-Acting Muscarinic Antagonists (SAMA): Ipratropium
+3. Long-Acting Beta2-Agonists (LABA): Salmeterol, formoterol, indacaterol, olodaterol
+4. Long-Acting Muscarinic Antagonists (LAMA): Tiotropium, umeclidinium, glycopyrronium
+
+Inhaled Corticosteroids (ICS):
+- Not recommended as monotherapy in COPD
+- Used in combination with LABA for patients with frequent exacerbations and eosinophilia
+- ICS/LABA combinations: Fluticasone/salmeterol, budesonide/formoterol
+
+Triple Therapy: ICS + LABA + LAMA (for patients with persistent exacerbations despite dual therapy)
+
+Other Therapies:
+- Phosphodiesterase-4 (PDE4) Inhibitors: Roflumilast (for frequent exacerbators with chronic bronchitis phenotype)
+- Mucolytics: N-acetylcysteine, carbocisteine (may reduce exacerbation frequency)
+- Prophylactic antibiotics: Azithromycin (for frequent exacerbators)
+
+Non-Pharmacological Management:
+1. Smoking cessation: Most important intervention; combination of counseling and pharmacotherapy (NRT, varenicline, bupropion)
+2. Pulmonary rehabilitation: Exercise training, education, and behavior change
+3. Vaccination: Annual influenza, pneumococcal, COVID-19, and Tdap vaccines
+4. Supplemental oxygen therapy: For patients with PaO2 less than or equal to 55 mmHg or SpO2 less than or equal to 88%
+5. Non-invasive ventilation: For patients with chronic hypercapnic respiratory failure
+6. Surgical options: Lung volume reduction surgery, bullectomy, lung transplantation
+
+COPD Exacerbations
+An exacerbation is an acute worsening of respiratory symptoms that results in additional therapy. Common triggers include viral and bacterial infections, air pollution, and cold weather.
+Management: Increased bronchodilators, systemic corticosteroids (prednisolone 40 mg x 5 days), antibiotics (if purulent sputum or severe exacerbation), supplemental oxygen (target SpO2 88-92%), and non-invasive ventilation if indicated.

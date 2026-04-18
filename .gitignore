@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env
+.env.*
+
+# Local caches and temporary files
+*.log
+*.tmp
+~$*
+
+# Keep source docs, ignore generated vector stores
+data/vectorstore/
+data/vectorstore_a/
+data/vectorstore_b/
+data/vectorstore_c/
+data/tmp_chroma_quick/
+

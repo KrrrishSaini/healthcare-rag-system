@@ -1,0 +1,139 @@
+Cardiovascular Disease: Pathophysiology, Diagnosis, and Management
+
+Introduction
+Cardiovascular disease (CVD) encompasses a range of conditions affecting the heart and blood vessels. It remains the leading cause of death globally, accounting for approximately 17.9 million deaths annually, representing 32% of all global deaths. The major types include coronary artery disease, cerebrovascular disease, peripheral arterial disease, and heart failure.
+
+Coronary Artery Disease (CAD)
+
+Pathophysiology
+Coronary artery disease, also known as ischemic heart disease, results from atherosclerosis of the coronary arteries. Atherosclerosis is a chronic inflammatory process involving:
+1. Endothelial injury and dysfunction
+2. Lipid accumulation and oxidation in the arterial wall
+3. Inflammatory cell recruitment (monocytes, T-lymphocytes)
+4. Foam cell formation and fatty streak development
+5. Smooth muscle cell migration and fibrous cap formation
+6. Plaque progression, calcification, and potential rupture
+7. Thrombosis following plaque rupture leading to acute coronary syndromes
+
+Risk Factors
+Non-modifiable: Age, male sex, family history of premature CVD, genetic factors
+Modifiable: Hypertension, dyslipidemia, diabetes mellitus, smoking, obesity, physical inactivity, unhealthy diet, excessive alcohol, psychosocial stress
+
+Clinical Presentations
+
+Stable Angina Pectoris
+- Chest pain/discomfort precipitated by physical exertion or emotional stress
+- Typically described as pressure, heaviness, or squeezing
+- Usually relieved by rest or sublingual nitroglycerin within 5 minutes
+- Duration: 2-10 minutes
+- Diagnosed by exercise stress testing, stress echocardiography, or coronary CT angiography
+
+Acute Coronary Syndromes (ACS)
+Three categories based on clinical presentation, ECG findings, and cardiac biomarkers:
+
+1. ST-Elevation Myocardial Infarction (STEMI)
+   - Complete coronary artery occlusion
+   - ST-segment elevation on ECG
+   - Elevated cardiac troponin
+   - Requires emergent reperfusion therapy (PCI within 90 minutes or thrombolysis within 30 minutes)
+
+2. Non-ST-Elevation Myocardial Infarction (NSTEMI)
+   - Partial coronary occlusion or complete occlusion with collateral circulation
+   - ST-segment depression or T-wave inversion on ECG
+   - Elevated cardiac troponin
+   - Early invasive strategy (PCI within 24-72 hours) recommended for high-risk patients
+
+3. Unstable Angina
+   - Partial coronary occlusion
+   - ST-segment changes possible but no troponin elevation
+   - New onset, crescendo, or rest angina
+   - Risk stratification using TIMI or GRACE score
+
+Diagnostic Approach
+1. Clinical history and physical examination
+2. 12-lead ECG (within 10 minutes of presentation for ACS)
+3. Cardiac biomarkers: Troponin I/T (high-sensitivity assays preferred)
+4. Chest X-ray
+5. Echocardiography: Assess wall motion abnormalities and ejection fraction
+6. Coronary angiography: Gold standard for defining coronary anatomy
+7. CT Coronary Angiography: Non-invasive alternative for stable chest pain
+8. Stress testing: Exercise ECG, stress echo, or nuclear perfusion imaging
+
+Management of CAD
+
+Medical Therapy
+- Antiplatelet agents: Aspirin (75-100 mg daily) for all CAD patients; dual antiplatelet therapy (DAPT) with P2Y12 inhibitor after ACS/PCI
+- Statins: High-intensity statin therapy (atorvastatin 40-80 mg or rosuvastatin 20-40 mg)
+- Beta-blockers: Reduce heart rate and myocardial oxygen demand
+- ACE inhibitors/ARBs: Especially in patients with LV dysfunction, diabetes, or hypertension
+- Nitrates: For symptomatic relief of angina
+- Anticoagulation: In ACS setting (heparin, enoxaparin, fondaparinux)
+
+Interventional Procedures
+- Percutaneous Coronary Intervention (PCI): Balloon angioplasty with stent placement
+- Drug-eluting stents (DES) preferred over bare-metal stents (BMS)
+- Coronary Artery Bypass Grafting (CABG): Recommended for left main disease, triple-vessel disease, or when PCI is not feasible
+
+Heart Failure
+
+Definition and Classification
+Heart failure is a clinical syndrome where the heart is unable to pump sufficient blood to meet the body's metabolic demands. It can be classified by:
+
+Ejection Fraction:
+- Heart Failure with Reduced Ejection Fraction (HFrEF): EF less than or equal to 40%
+- Heart Failure with Mildly Reduced EF (HFmrEF): EF 41-49%
+- Heart Failure with Preserved EF (HFpEF): EF greater than or equal to 50%
+
+NYHA Functional Classification:
+- Class I: No limitation of physical activity
+- Class II: Slight limitation; comfortable at rest, symptoms with ordinary activity
+- Class III: Marked limitation; comfortable at rest, symptoms with less than ordinary activity
+- Class IV: Unable to carry on any physical activity without symptoms; symptoms at rest
+
+Common Causes
+- Coronary artery disease (most common cause in developed countries)
+- Hypertension
+- Valvular heart disease
+- Cardiomyopathies (dilated, hypertrophic, restrictive)
+- Myocarditis
+- Congenital heart disease
+- Arrhythmias (atrial fibrillation, ventricular tachycardia)
+
+Symptoms and Signs
+Symptoms: Dyspnea (exertional and at rest), orthopnea, paroxysmal nocturnal dyspnea, fatigue, exercise intolerance, ankle swelling, nocturnal cough
+Signs: Elevated JVP, hepatojugular reflux, S3 gallop, pulmonary rales, peripheral edema, hepatomegaly, ascites
+
+Diagnosis
+- BNP or NT-proBNP: Elevated levels support diagnosis (BNP greater than 100 pg/mL, NT-proBNP greater than 300 pg/mL)
+- Echocardiography: Essential for assessing EF, wall motion, valve function, and diastolic function
+- ECG: May show LVH, arrhythmias, or evidence of prior MI
+- Chest X-ray: Cardiomegaly, pulmonary congestion, pleural effusions
+- Cardiac MRI: For detailed assessment of structure and function
+
+Pharmacological Management of HFrEF (Guideline-Directed Medical Therapy)
+1. ACE Inhibitors or ARBs (or ARNI - sacubitril/valsartan): Reduce mortality and hospitalizations
+2. Beta-Blockers (carvedilol, bisoprolol, metoprolol succinate): Reduce mortality
+3. Mineralocorticoid Receptor Antagonists (spironolactone, eplerenone): Reduce mortality in NYHA II-IV
+4. SGLT2 Inhibitors (dapagliflozin, empagliflozin): Reduce hospitalizations and mortality
+5. Diuretics: Loop diuretics (furosemide) for volume management
+6. Hydralazine/Isosorbide dinitrate: Alternative for patients intolerant of ACE inhibitors/ARBs
+7. Ivabradine: For patients with heart rate greater than 70 bpm despite beta-blocker therapy
+
+Device Therapy
+- Implantable Cardioverter-Defibrillator (ICD): Primary prevention in patients with EF less than or equal to 35%
+- Cardiac Resynchronization Therapy (CRT): For patients with EF less than or equal to 35% and wide QRS complex
+- Left Ventricular Assist Devices (LVAD): Bridge to transplant or destination therapy
+- Heart Transplantation: For end-stage heart failure refractory to medical therapy
+
+Prevention of Cardiovascular Disease
+Primary prevention strategies include:
+1. Blood pressure control (target less than 130/80 mmHg)
+2. Lipid management (LDL-C targets based on cardiovascular risk)
+3. Diabetes management (HbA1c less than 7%)
+4. Smoking cessation
+5. Regular physical activity (150+ minutes/week moderate intensity)
+6. Healthy diet (Mediterranean or DASH diet)
+7. Weight management (BMI 18.5-24.9)
+8. Moderate alcohol consumption
+9. Stress management
+10. Regular health screenings and risk assessment (using tools like Framingham Risk Score or ASCVD Risk Calculator)

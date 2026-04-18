@@ -1,0 +1,44 @@
+# Locked dependency snapshot generated from the local Python 3.13 environment.
+# Install with: pip install -r requirements.lock.txt
+#
+# NOTE: A few packages from requirements.txt were not installed locally when this
+# lock was generated. Those are marked as UNRESOLVED and kept as minimum specs.
+
+# Document Processing
+PyPDF2==3.0.1
+python-docx==1.2.0
+beautifulsoup4==4.14.3
+chardet>=5.0.0  # UNRESOLVED
+
+# Text Chunking
+langchain>=0.1.0  # UNRESOLVED
+langchain-text-splitters>=0.0.1  # UNRESOLVED
+nltk>=3.8.0  # UNRESOLVED
+
+# Embeddings
+sentence-transformers==3.4.1
+transformers==4.53.0
+torch==2.7.1
+
+# Vector Databases
+chromadb==1.5.6
+faiss-cpu==1.13.2
+
+# LLM Integration
+huggingface-hub==0.36.2
+accelerate==1.13.0
+
+# Evaluation
+rouge-score>=0.1.2  # UNRESOLVED
+scikit-learn==1.6.1
+numpy==2.2.6
+pandas==2.2.3
+
+# UI
+gradio==6.11.0
+
+# Utilities
+python-dotenv==1.2.2
+tqdm==4.67.1
+tabulate==0.10.0
+matplotlib>=3.7.0  # UNRESOLVED

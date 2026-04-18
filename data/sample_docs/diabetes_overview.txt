@@ -1,0 +1,66 @@
+Diabetes Mellitus: A Comprehensive Overview
+
+Introduction to Diabetes
+Diabetes mellitus is a group of metabolic diseases characterized by chronic hyperglycemia resulting from defects in insulin secretion, insulin action, or both. The chronic hyperglycemia of diabetes is associated with long-term damage, dysfunction, and failure of various organs, especially the eyes, kidneys, nerves, heart, and blood vessels.
+
+Types of Diabetes
+
+Type 1 Diabetes Mellitus
+Type 1 diabetes (T1D) accounts for approximately 5-10% of all diabetes cases. It results from autoimmune destruction of the insulin-producing beta cells of the pancreas. The rate of beta-cell destruction is quite variable, being rapid in some individuals (mainly infants and children) and slow in others (mainly adults). Patients with Type 1 diabetes require exogenous insulin for survival. The classic symptoms include polyuria, polydipsia, polyphagia, and weight loss. Diabetic ketoacidosis (DKA) is a life-threatening complication that may be the presenting manifestation of T1D.
+
+Type 2 Diabetes Mellitus
+Type 2 diabetes (T2D) accounts for approximately 90-95% of all diabetes cases. It is characterized by insulin resistance and relative (rather than absolute) insulin deficiency. Most patients with T2D are obese, and obesity itself causes some degree of insulin resistance. Risk factors include age, obesity, family history, physical inactivity, race/ethnicity, and history of gestational diabetes. Type 2 diabetes frequently goes undiagnosed for many years because hyperglycemia develops gradually and is often not severe enough to cause classic diabetes symptoms.
+
+Gestational Diabetes Mellitus
+Gestational diabetes mellitus (GDM) is defined as glucose intolerance that is first recognized during pregnancy. It occurs in approximately 7% of all pregnancies. Women with GDM are at increased risk for developing type 2 diabetes later in life. Management includes dietary modifications, physical activity, blood glucose monitoring, and insulin therapy when needed.
+
+Diagnosis of Diabetes
+The diagnosis of diabetes can be established using any of the following criteria:
+1. Fasting Plasma Glucose (FPG) greater than or equal to 126 mg/dL (7.0 mmol/L)
+2. 2-hour Plasma Glucose greater than or equal to 200 mg/dL (11.1 mmol/L) during an Oral Glucose Tolerance Test (OGTT)
+3. HbA1c greater than or equal to 6.5% (48 mmol/mol)
+4. Random Plasma Glucose greater than or equal to 200 mg/dL (11.1 mmol/L) in a patient with classic symptoms of hyperglycemia
+
+Prediabetes is diagnosed when fasting glucose is between 100-125 mg/dL (impaired fasting glucose) or 2-hour OGTT glucose is between 140-199 mg/dL (impaired glucose tolerance), or HbA1c is between 5.7-6.4%.
+
+Complications of Diabetes
+
+Microvascular Complications
+1. Diabetic Retinopathy: The leading cause of blindness in working-age adults. It affects approximately one-third of people with diabetes. Stages include non-proliferative diabetic retinopathy (NPDR) and proliferative diabetic retinopathy (PDR). Annual dilated eye examinations are recommended for early detection.
+
+2. Diabetic Nephropathy: Occurs in 20-40% of patients with diabetes and is the leading cause of end-stage renal disease (ESRD). It is characterized by persistent albuminuria, declining glomerular filtration rate (GFR), and elevated blood pressure. ACE inhibitors or ARBs are recommended for treatment.
+
+3. Diabetic Neuropathy: The most common complication of diabetes, affecting up to 50% of patients. Types include distal symmetric polyneuropathy, autonomic neuropathy, and focal neuropathies. Symptoms include numbness, tingling, pain, and loss of sensation in the extremities.
+
+Macrovascular Complications
+1. Cardiovascular Disease (CVD): People with diabetes have a 2-4 times higher risk of CVD compared to those without diabetes. CVD is the leading cause of death in people with diabetes.
+
+2. Cerebrovascular Disease: Diabetes increases the risk of stroke by 2-4 times. Risk factor management including blood pressure control, lipid management, and antiplatelet therapy is essential.
+
+3. Peripheral Arterial Disease (PAD): Affects approximately 20-30% of patients with diabetes. It can lead to claudication, non-healing ulcers, and amputation.
+
+Treatment and Management
+
+Lifestyle Modifications
+- Medical Nutrition Therapy (MNT): Individualized meal planning focusing on carbohydrate counting, portion control, and healthy food choices
+- Physical Activity: At least 150 minutes per week of moderate-intensity aerobic activity
+- Weight Management: 5-7% weight loss for overweight/obese individuals with prediabetes or T2D
+
+Pharmacological Treatment for Type 2 Diabetes
+First-line therapy: Metformin remains the preferred initial pharmacological agent. It reduces hepatic glucose production and improves insulin sensitivity.
+
+Second-line agents include:
+- Sulfonylureas (e.g., glipizide, glyburide): Stimulate insulin secretion
+- DPP-4 Inhibitors (e.g., sitagliptin, saxagliptin): Enhance incretin effect
+- GLP-1 Receptor Agonists (e.g., liraglutide, semaglutide): Enhance glucose-dependent insulin secretion and reduce appetite
+- SGLT2 Inhibitors (e.g., empagliflozin, dapagliflozin): Reduce renal glucose reabsorption; have cardiovascular and renal benefits
+- Thiazolidinediones (e.g., pioglitazone): Improve insulin sensitivity
+- Insulin therapy: May be needed when oral agents are insufficient
+
+Monitoring
+- Self-Monitoring of Blood Glucose (SMBG): Recommended for patients on insulin therapy
+- Continuous Glucose Monitoring (CGM): Provides real-time glucose readings and trends
+- HbA1c Testing: Recommended at least twice yearly; target is generally less than 7% for most adults
+
+Prevention
+Type 2 diabetes can be prevented or delayed through lifestyle interventions. The Diabetes Prevention Program (DPP) demonstrated that intensive lifestyle modification reduced the incidence of T2D by 58% compared to placebo. Key interventions include maintaining a healthy weight, regular physical activity, and a balanced diet.

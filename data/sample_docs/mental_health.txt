@@ -1,0 +1,104 @@
+Mental Health Disorders: Depression, Anxiety, and Treatment Approaches
+
+MAJOR DEPRESSIVE DISORDER (MDD)
+
+Overview
+Major Depressive Disorder is one of the most common mental health conditions, affecting approximately 280 million people worldwide. It is a leading cause of disability and contributes significantly to the global burden of disease. MDD can occur at any age but the median age of onset is 32 years. Women are approximately twice as likely as men to be affected.
+
+Diagnostic Criteria (DSM-5)
+At least 5 of the following symptoms present during the same 2-week period, with at least one being depressed mood or loss of interest:
+1. Depressed mood most of the day, nearly every day
+2. Markedly diminished interest or pleasure in all or almost all activities (anhedonia)
+3. Significant weight loss or gain (greater than 5% change in a month) or change in appetite
+4. Insomnia or hypersomnia nearly every day
+5. Psychomotor agitation or retardation
+6. Fatigue or loss of energy
+7. Feelings of worthlessness or excessive guilt
+8. Diminished ability to think or concentrate, or indecisiveness
+9. Recurrent thoughts of death or suicidal ideation
+
+Etiology
+The cause of MDD is multifactorial:
+- Biological: Neurotransmitter imbalances (serotonin, norepinephrine, dopamine), HPA axis dysregulation, neuroinflammation, reduced neuroplasticity
+- Genetic: Heritability of approximately 40-50%; polygenic inheritance
+- Psychological: Negative cognitive patterns, learned helplessness, early childhood trauma
+- Social: Stressful life events, social isolation, poverty, relationship problems
+
+Treatment
+
+Pharmacotherapy:
+1. Selective Serotonin Reuptake Inhibitors (SSRIs): First-line treatment
+   - Fluoxetine, sertraline, paroxetine, citalopram, escitalopram
+   - Side effects: Nausea, sexual dysfunction, weight gain, insomnia
+
+2. Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs):
+   - Venlafaxine, duloxetine, desvenlafaxine
+   - Side effects: Similar to SSRIs plus elevated blood pressure
+
+3. Atypical Antidepressants:
+   - Bupropion: Norepinephrine-dopamine reuptake inhibitor; lower risk of sexual dysfunction
+   - Mirtazapine: Noradrenergic and specific serotonergic; sedating, weight gain
+
+4. Tricyclic Antidepressants (TCAs):
+   - Amitriptyline, nortriptyline, imipramine
+   - Effective but more side effects; dangerous in overdose
+
+5. Monoamine Oxidase Inhibitors (MAOIs):
+   - Phenelzine, tranylcypromine
+   - Dietary restrictions required (tyramine-containing foods); drug interactions
+
+Psychotherapy:
+1. Cognitive Behavioral Therapy (CBT): Identifies and modifies negative thought patterns; evidence-based first-line psychotherapy
+2. Interpersonal Therapy (IPT): Focuses on improving interpersonal relationships and communication
+3. Behavioral Activation: Increases engagement in positive activities
+4. Psychodynamic Therapy: Explores unconscious patterns and past experiences
+5. Mindfulness-Based Cognitive Therapy (MBCT): Combines CBT with mindfulness; effective for relapse prevention
+
+Other Treatments:
+- Electroconvulsive Therapy (ECT): For severe, treatment-resistant depression
+- Transcranial Magnetic Stimulation (TMS): Non-invasive brain stimulation
+- Ketamine/Esketamine: Rapid-acting antidepressant for treatment-resistant cases
+- Light Therapy: For seasonal affective disorder (SAD)
+- Exercise: Regular physical activity has antidepressant effects
+
+ANXIETY DISORDERS
+
+Generalized Anxiety Disorder (GAD)
+Characterized by excessive, persistent worry about various topics for at least 6 months, accompanied by at least 3 of: restlessness, fatigue, difficulty concentrating, irritability, muscle tension, and sleep disturbance. Prevalence is approximately 3-5% of the population.
+
+Panic Disorder
+Recurrent unexpected panic attacks (sudden surges of intense fear or discomfort reaching a peak within minutes) with persistent concern about additional attacks or their consequences. Symptoms include palpitations, sweating, trembling, shortness of breath, chest pain, nausea, dizziness, derealization, fear of losing control, and fear of dying.
+
+Social Anxiety Disorder
+Marked fear or anxiety about social situations where the individual may be scrutinized by others. The fear is out of proportion to the actual threat and leads to avoidance behavior. Prevalence is approximately 7-12%.
+
+Specific Phobias
+Marked fear or anxiety about a specific object or situation (e.g., flying, heights, animals, blood-injection-injury). The phobic stimulus almost always provokes immediate anxiety and is actively avoided.
+
+Treatment of Anxiety Disorders
+
+Pharmacotherapy:
+1. SSRIs: First-line for most anxiety disorders (sertraline, escitalopram, paroxetine)
+2. SNRIs: Venlafaxine, duloxetine (effective for GAD)
+3. Benzodiazepines: Alprazolam, lorazepam, clonazepam (short-term use only due to dependence risk)
+4. Buspirone: Non-benzodiazepine anxiolytic for GAD
+5. Pregabalin: For GAD (approved in some countries)
+6. Beta-blockers: Propranolol (for performance anxiety)
+
+Psychotherapy:
+1. CBT: Gold standard for anxiety disorders; includes cognitive restructuring and exposure therapy
+2. Exposure Therapy: Systematic desensitization to feared stimuli; particularly effective for phobias and panic disorder
+3. Acceptance and Commitment Therapy (ACT): Focuses on accepting anxious thoughts while pursuing valued actions
+4. Applied Relaxation: Progressive muscle relaxation and breathing techniques
+
+OBSESSIVE-COMPULSIVE DISORDER (OCD)
+Characterized by obsessions (recurrent, unwanted intrusive thoughts) and compulsions (repetitive behaviors or mental acts performed to reduce anxiety). Prevalence is approximately 2-3%. First-line treatment includes CBT with Exposure and Response Prevention (ERP) and/or SSRIs at higher doses than used for depression.
+
+POST-TRAUMATIC STRESS DISORDER (PTSD)
+Develops after exposure to a traumatic event. Symptoms include intrusive memories/flashbacks, avoidance of trauma-related stimuli, negative alterations in cognition and mood, and hyperarousal. Duration greater than 1 month. Treatment includes trauma-focused CBT, Eye Movement Desensitization and Reprocessing (EMDR), and pharmacotherapy (SSRIs: sertraline, paroxetine).
+
+SUICIDE RISK ASSESSMENT
+Key risk factors: Previous suicide attempts, family history of suicide, current psychiatric illness, substance abuse, hopelessness, social isolation, access to lethal means, chronic pain/illness, recent loss or crisis.
+Protective factors: Social support, reasons for living, children in the home, religious beliefs, therapeutic alliance.
+Assessment tools: PHQ-9, Columbia Suicide Severity Rating Scale (C-SSRS), Beck Scale for Suicidal Ideation.
+Management: Safety planning, means restriction, close follow-up, hospitalization if imminent risk.

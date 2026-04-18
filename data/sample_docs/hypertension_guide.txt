@@ -1,0 +1,129 @@
+Hypertension: Clinical Guidelines and Management
+
+Overview
+Hypertension, or high blood pressure, is a chronic medical condition in which the blood pressure in the arteries is persistently elevated. It is one of the most important risk factors for cardiovascular disease, stroke, and kidney disease. Approximately 1.28 billion adults aged 30-79 years worldwide have hypertension, and nearly half are unaware of their condition.
+
+Blood Pressure Classification (ACC/AHA 2017 Guidelines)
+- Normal: Systolic less than 120 mmHg AND Diastolic less than 80 mmHg
+- Elevated: Systolic 120-129 mmHg AND Diastolic less than 80 mmHg
+- Stage 1 Hypertension: Systolic 130-139 mmHg OR Diastolic 80-89 mmHg
+- Stage 2 Hypertension: Systolic 140 mmHg or higher OR Diastolic 90 mmHg or higher
+- Hypertensive Crisis: Systolic higher than 180 mmHg AND/OR Diastolic higher than 120 mmHg
+
+Causes and Risk Factors
+
+Primary (Essential) Hypertension
+Accounts for approximately 90-95% of cases. The exact cause is unknown, but several risk factors contribute:
+- Age: Risk increases with age
+- Family history and genetic factors
+- Obesity and overweight (BMI greater than 25)
+- High sodium intake (greater than 2,300 mg/day)
+- Low potassium intake
+- Physical inactivity
+- Excessive alcohol consumption
+- Smoking and tobacco use
+- Chronic stress
+- Race/ethnicity (higher prevalence in African Americans)
+
+Secondary Hypertension
+Accounts for approximately 5-10% of cases and has identifiable causes:
+- Chronic kidney disease
+- Renal artery stenosis
+- Primary aldosteronism
+- Pheochromocytoma
+- Cushing's syndrome
+- Thyroid disorders
+- Obstructive sleep apnea
+- Coarctation of the aorta
+- Medications (NSAIDs, oral contraceptives, decongestants)
+
+Pathophysiology
+Blood pressure is determined by cardiac output and systemic vascular resistance. Hypertension develops when there is an imbalance in the regulatory mechanisms:
+
+1. Renin-Angiotensin-Aldosterone System (RAAS): Overactivation leads to vasoconstriction and sodium/water retention
+2. Sympathetic Nervous System: Increased activity causes elevated heart rate and vasoconstriction
+3. Endothelial Dysfunction: Reduced nitric oxide production impairs vasodilation
+4. Renal Mechanisms: Impaired sodium excretion leads to volume expansion
+
+Target Organ Damage
+
+Heart
+- Left ventricular hypertrophy (LVH)
+- Heart failure (both systolic and diastolic)
+- Coronary artery disease
+- Atrial fibrillation
+
+Brain
+- Ischemic stroke
+- Hemorrhagic stroke
+- Transient ischemic attacks (TIA)
+- Vascular dementia
+- Hypertensive encephalopathy
+
+Kidneys
+- Chronic kidney disease
+- Hypertensive nephrosclerosis
+- End-stage renal disease
+- Proteinuria/albuminuria
+
+Eyes
+- Hypertensive retinopathy
+- Papilledema
+- Vision loss
+
+Blood Vessels
+- Peripheral arterial disease
+- Aortic aneurysm
+- Aortic dissection
+
+Treatment Guidelines
+
+Non-Pharmacological Interventions (Lifestyle Modifications)
+1. DASH Diet: Rich in fruits, vegetables, whole grains, and low-fat dairy; reduces BP by 8-14 mmHg
+2. Sodium Restriction: Less than 2,300 mg/day (ideally less than 1,500 mg/day); reduces BP by 2-8 mmHg
+3. Weight Loss: Each kg of weight loss reduces BP by approximately 1 mmHg
+4. Physical Activity: 150 minutes/week of moderate aerobic exercise; reduces BP by 4-9 mmHg
+5. Alcohol Moderation: No more than 2 drinks/day for men, 1 for women; reduces BP by 2-4 mmHg
+6. Smoking Cessation: Does not directly lower BP but significantly reduces cardiovascular risk
+7. Stress Management: Relaxation techniques, meditation, and adequate sleep
+
+Pharmacological Treatment
+
+First-Line Antihypertensive Agents:
+
+1. ACE Inhibitors (e.g., lisinopril, enalapril, ramipril)
+   - Mechanism: Block conversion of angiotensin I to angiotensin II
+   - Benefits: Renal protective, beneficial in heart failure and diabetes
+   - Side effects: Dry cough, hyperkalemia, angioedema (rare)
+
+2. Angiotensin II Receptor Blockers (ARBs) (e.g., losartan, valsartan, irbesartan)
+   - Mechanism: Block angiotensin II AT1 receptors
+   - Benefits: Similar to ACE inhibitors without cough; renal protective
+   - Side effects: Hyperkalemia, dizziness
+
+3. Calcium Channel Blockers (CCBs) (e.g., amlodipine, nifedipine, diltiazem)
+   - Mechanism: Block calcium entry into vascular smooth muscle cells
+   - Benefits: Effective in elderly and African American patients
+   - Side effects: Peripheral edema, constipation, headache
+
+4. Thiazide Diuretics (e.g., hydrochlorothiazide, chlorthalidone, indapamide)
+   - Mechanism: Inhibit sodium reabsorption in distal convoluted tubule
+   - Benefits: Cost-effective, reduce cardiovascular events
+   - Side effects: Hypokalemia, hyperuricemia, hyperglycemia
+
+Treatment Targets
+- General population: Less than 130/80 mmHg
+- Elderly (65+ years): Less than 130/80 mmHg (if tolerated)
+- Diabetes: Less than 130/80 mmHg
+- Chronic kidney disease: Less than 130/80 mmHg
+- After stroke/TIA: Less than 130/80 mmHg
+
+Hypertensive Emergencies
+A hypertensive emergency is defined as severely elevated BP (usually greater than 180/120 mmHg) associated with acute target organ damage. Requires immediate hospitalization and intravenous antihypertensive therapy. Common IV agents include nitroprusside, labetalol, nicardipine, and clevidipine. The goal is to reduce mean arterial pressure by no more than 25% within the first hour.
+
+Monitoring and Follow-Up
+- Home blood pressure monitoring is recommended for all patients with hypertension
+- Follow-up visits should be scheduled monthly until BP is at target
+- Once at target, follow-up every 3-6 months
+- Annual assessment for target organ damage (renal function, urinalysis, ECG)
+- Regular monitoring of electrolytes and renal function in patients on medication

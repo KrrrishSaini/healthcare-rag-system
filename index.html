@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthcare RAG Portfolio Demo</title>
+  <style>
+    :root {
+      --bg: #f4f7f0;
+      --bg-2: #e9efe4;
+      --ink: #14230f;
+      --ink-muted: #38542e;
+      --accent: #0f766e;
+      --accent-2: #164e63;
+      --card: rgba(255, 255, 255, 0.82);
+      --line: rgba(20, 35, 15, 0.14);
+      --ok: #166534;
+      --warn: #92400e;
+      --shadow: 0 18px 42px rgba(20, 35, 15, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Space Grotesk", "IBM Plex Sans", "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 84% 10%, rgba(15, 118, 110, 0.18), transparent 45%),
+        radial-gradient(circle at 16% 22%, rgba(22, 78, 99, 0.15), transparent 48%),
+        linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+      min-height: 100vh;
+      line-height: 1.45;
+    }
+
+    .wrap {
+      width: min(980px, 92vw);
+      margin: 36px auto 56px;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, rgba(20, 35, 15, 0.95), rgba(22, 78, 99, 0.9));
+      color: #f8fff6;
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+      animation: rise 600ms ease-out both;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -30% -60% auto;
+      width: 380px;
+      height: 380px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.14), transparent 70%);
+      transform: rotate(22deg);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid rgba(248, 255, 246, 0.35);
+      border-radius: 999px;
+      padding: 6px 11px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.4vw, 2.65rem);
+      line-height: 1.07;
+    }
+
+    .sub {
+      margin: 0;
+      color: rgba(248, 255, 246, 0.92);
+      max-width: 720px;
+    }
+
+    .grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(4px);
+      animation: rise 650ms ease-out both;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+    }
+
+    label {
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      font: inherit;
+      resize: vertical;
+      padding: 12px;
+      outline: none;
+      transition: border-color 120ms ease, box-shadow 120ms ease;
+    }
+
+    textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.15);
+    }
+
+    .actions {
+      margin-top: 10px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: none;
+      border-radius: 11px;
+      padding: 11px 14px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: var(--accent);
+      color: #f8fff6;
+    }
+
+    .ghost {
+      background: rgba(20, 35, 15, 0.08);
+      color: var(--ink);
+    }
+
+    .status {
+      margin-top: 10px;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      min-height: 1.5em;
+    }
+
+    .status.ok {
+      color: var(--ok);
+      font-weight: 600;
+    }
+
+    .status.warn {
+      color: var(--warn);
+      font-weight: 600;
+    }
+
+    .answer {
+      margin-top: 12px;
+      border-left: 4px solid var(--accent);
+      padding: 10px 12px;
+      background: rgba(15, 118, 110, 0.08);
+      border-radius: 0 10px 10px 0;
+      white-space: pre-wrap;
+    }
+
+    .sources {
+      margin-top: 16px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .sources li {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .src-title {
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .src-snippet {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+
+    .links a {
+      color: var(--accent-2);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 2px;
+      font-weight: 700;
+    }
+
+    .small {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 840px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="tag">Portfolio Deployment</span>
+      <h1>Healthcare RAG System</h1>
+      <p class="sub">
+        A live showcase deployment of my GenAI healthcare retrieval project.
+        This Vercel version runs a lightweight retrieval pipeline for fast and stable demos.
+      </p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Ask a Healthcare Question</h2>
+        <label for="question">Question</label>
+        <textarea id="question" placeholder="Example: What lifestyle changes help manage hypertension?"></textarea>
+        <div class="actions">
+          <button id="askBtn" class="primary">Run Retrieval Demo</button>
+          <button id="sampleBtn" class="ghost">Use Sample Question</button>
+        </div>
+        <div id="status" class="status">Ready.</div>
+        <div id="answer" class="answer" hidden></div>
+        <ul id="sources" class="sources" hidden></ul>
+      </article>
+
+      <aside class="card">
+        <h2>What This Shows</h2>
+        <p class="small">
+          This deployment demonstrates retrieval and source-grounded answer synthesis over
+          curated healthcare documents.
+        </p>
+        <p class="small">
+          Full local version includes configurable chunking, embeddings, vector stores,
+          and open-source LLM generation via Gradio UI.
+        </p>
+        <p class="links small">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub Profile</a>
+        </p>
+      </aside>
+    </section>
+  </main>
+
+  <script>
+    const questionEl = document.getElementById("question");
+    const askBtn = document.getElementById("askBtn");
+    const sampleBtn = document.getElementById("sampleBtn");
+    const statusEl = document.getElementById("status");
+    const answerEl = document.getElementById("answer");
+    const sourcesEl = document.getElementById("sources");
+
+    sampleBtn.addEventListener("click", () => {
+      questionEl.value = "What are common risk factors and prevention tips for cardiovascular disease?";
+      questionEl.focus();
+    });
+
+    askBtn.addEventListener("click", async () => {
+      const question = questionEl.value.trim();
+      if (!question) {
+        setStatus("Enter a question first.", "warn");
+        return;
+      }
+
+      setStatus("Running retrieval...");
+      answerEl.hidden = true;
+      sourcesEl.hidden = true;
+      sourcesEl.innerHTML = "";
+
+      try {
+        const response = await fetch("/api/query", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.error || "Request failed");
+        }
+
+        setStatus(`Completed in ${data.latency_ms} ms.`, "ok");
+        answerEl.textContent = data.answer;
+        answerEl.hidden = false;
+
+        if (Array.isArray(data.sources) && data.sources.length > 0) {
+          data.sources.forEach((src) => {
+            const li = document.createElement("li");
+            li.innerHTML = `
+              <div class="src-title">${src.source} (score: ${src.score.toFixed(3)})</div>
+              <div class="src-snippet">${escapeHtml(src.snippet)}</div>
+            `;
+            sourcesEl.appendChild(li);
+          });
+          sourcesEl.hidden = false;
+        }
+      } catch (error) {
+        setStatus(error.message || "Unexpected error.", "warn");
+      }
+    });
+
+    function setStatus(text, kind) {
+      statusEl.textContent = text;
+      statusEl.className = "status" + (kind ? ` ${kind}` : "");
+    }
+
+    function escapeHtml(input) {
+      return input
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;");
+    }
+  </script>
+</body>
+</html>
+
