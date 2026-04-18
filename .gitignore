@@ -19,3 +19,4 @@ data/vectorstore_b/
 data/vectorstore_c/
 data/tmp_chroma_quick/
 
+.vercel

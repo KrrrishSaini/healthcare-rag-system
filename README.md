@@ -37,3 +37,7 @@ vercel --prod
 - Vercel deployment is a portfolio demo path designed for fast cold starts.
 - Full Gradio + local-LLM workflow remains available for local runs.
 
+## Links
+
+- GitHub: https://github.com/KrrrishSaini/healthcare-rag-system
+- Live (Vercel alias): https://ragsystem-beta.vercel.app
