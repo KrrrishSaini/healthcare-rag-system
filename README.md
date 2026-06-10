@@ -5,7 +5,7 @@ Healthcare domain RAG project with configurable chunking, embeddings, vector sto
 ## Project Modes
 
 - Local full system (`app.py`): full pipeline with open-source models.
-- Vercel showcase (`index.html` + `api/query.js`): lightweight retrieval demo optimized for fast portfolio deployment.
+- Vercel showcase (`index.html` + `api/query.js`): lightweight retrieval demo.
 
 ## Run Locally (Full App)
 
